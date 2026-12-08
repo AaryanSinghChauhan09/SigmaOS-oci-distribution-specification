@@ -3,7 +3,7 @@ name = "SigmaOS-oci-distribution-specification"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS oci-distribution-specification component - virtualization"
+description = "SigmaOS oci-distribution-specification component - backend dispatch"
 
 [lib]
 name = "oci_distribution_specification"
