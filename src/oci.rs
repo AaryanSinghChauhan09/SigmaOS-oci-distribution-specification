@@ -467,9 +467,10 @@ mod tests {
             manifest_path("library/ubuntu", "latest"),
             "/v2/library/ubuntu/manifests/latest"
         );
+        let dg = format!("sha256:{}", "d".repeat(64));
         assert_eq!(
-            manifest_path("library/ubuntu", &format!("sha256:{}", "d".repeat(64))),
-            "/v2/library/ubuntu/manifests/sha256:ddd"
+            manifest_path("library/ubuntu", &dg),
+            format!("/v2/library/ubuntu/manifests/{dg}")
         );
         assert_eq!(blob_path("x", "sha256:abc"), "/v2/x/blobs/sha256:abc");
         assert_eq!(tags_path("x"), "/v2/x/tags/list");
