@@ -1,5 +1,10 @@
 //! oci-distribution-specification — backend-dispatch library.
+//!
+//! Plus the OCI distribution model: media types, descriptors,
+//! manifests/indexes, registry API v2 routes, error codes,
+//! digest/repo/tag validation.
 #![forbid(unsafe_code)]
+pub mod oci;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
