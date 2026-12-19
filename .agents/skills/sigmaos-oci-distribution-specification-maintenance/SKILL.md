@@ -1,6 +1,6 @@
 ---
 name: sigmaos-oci-distribution-specification-maintenance
-description: Maintain SigmaOS-oci-distribution-specification (system): OCI Distribution Specification
+description: "Maintain SigmaOS-oci-distribution-specification (system): OCI Distribution Specification"
 ---
 
 # SigmaOS-oci-distribution-specification Maintenance & Parity Skill
