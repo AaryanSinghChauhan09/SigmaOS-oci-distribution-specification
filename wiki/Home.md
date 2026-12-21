@@ -4,7 +4,7 @@ OCI Distribution Specification
 
 ## Overview
 
-`SigmaOS-oci-distribution-specification` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-oci-distribution-specification` — OCI Distribution Specification. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
