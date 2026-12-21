@@ -7,7 +7,7 @@ description = "OCI Distribution Specification"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-oci-distribution-specification"]
 depends_on = []
 
 [maturity]
