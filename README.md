@@ -1,6 +1,6 @@
 # SigmaOS-oci-distribution-specification
 
-- **Description:** OCI Distribution Specification
+- **Description:** OCI distribution spec — backend-dispatch library for SigmaOS registry clients
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~610 non-empty LOC
 - **Tests:** `tests/` present

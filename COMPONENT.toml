@@ -3,7 +3,7 @@ name = "SigmaOS-oci-distribution-specification"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "OCI Distribution Specification"
+description = "OCI distribution spec — backend-dispatch library for SigmaOS registry clients"
 upstream = []
 
 [contract]

@@ -1,6 +1,6 @@
 # SigmaOS-oci-distribution-specification Component Wiki
 
-OCI Distribution Specification
+OCI distribution spec — backend-dispatch library for SigmaOS registry clients
 
 ## Component contract
 

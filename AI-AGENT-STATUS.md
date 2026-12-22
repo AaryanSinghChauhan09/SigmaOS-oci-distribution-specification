@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-oci-distribution-specification
-- **Description:** OCI Distribution Specification
+- **Description:** OCI distribution spec — backend-dispatch library for SigmaOS registry clients
 - **Implementation:** Rust — 4 source file(s), ~620 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

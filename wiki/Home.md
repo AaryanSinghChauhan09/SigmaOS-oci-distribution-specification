@@ -1,10 +1,10 @@
 # SigmaOS-oci-distribution-specification
 
-OCI Distribution Specification
+OCI distribution spec — backend-dispatch library for SigmaOS registry clients
 
 ## Overview
 
-`SigmaOS-oci-distribution-specification` — OCI Distribution Specification. It follows the fleet-wide
+`SigmaOS-oci-distribution-specification` — OCI distribution spec — backend-dispatch library for SigmaOS registry clients. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
