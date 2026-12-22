@@ -4,7 +4,7 @@ OCI Distribution Specification
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-oci-distribution-specification`
 - **Maturity:** Implemented
 - **Language:** rust
 
