@@ -3,7 +3,7 @@ name = "SigmaOS-oci-distribution-specification"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "OCI Distribution Specification"
+description = "OCI distribution spec — backend-dispatch library for SigmaOS registry clients"
 
 [lib]
 name = "oci_distribution_specification"
